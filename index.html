@@ -6,16 +6,25 @@
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>你可拉倒吧 V0.4</title>
-    <style>*{box-sizing:border-box}body{color:#72523d;background:#eee5d5;margin:0;font:16px system-ui}main{background:#f8f1e5;max-width:540px;min-height:100dvh;margin:auto}header{justify-content:space-between;align-items:center;padding:18px;display:flex}h1{margin:0;font-size:25px}button{cursor:pointer;font:inherit;border:0;border-radius:12px;padding:10px}#scene{background:#e9ddc7;border-radius:20px;height:min(52dvh,490px);margin:0 10px;position:relative;overflow:hidden}canvas{width:100%;height:100%;display:block}#msg{text-align:center;min-height:40px;padding:10px;font-size:13px}#lanes{grid-template-columns:repeat(4,1fr);gap:12px;padding:15px 20px;display:grid}.lane{align-content:start;gap:10px;display:grid}.tile{color:#fff;min-height:44px;padding:4px;font-size:24px;font-weight:900;box-shadow:0 4px #0003}.tile:disabled{opacity:.38}#meter{justify-content:space-between;margin:10px 20px;font-size:12px;display:flex}progress{accent-color:#83a66c;width:calc(100% - 40px);margin:0 20px}@media (height<=750px){header{padding-block:12px}#scene{height:min(52dvh,100dvh - 350px);min-height:215px}#lanes{padding-top:6px}}</style>
-    <script type="module" crossorigin src="/pixel-pull-play/assets/index-D6zOPhpv.js"></script>
+    <title>你可拉倒吧 V0.5</title>
+    <style>*{box-sizing:border-box}body{color:#72523d;background:#eee5d5;margin:0;font:16px system-ui}main{background:#f8f1e5;max-width:540px;min-height:100dvh;margin:auto}header{justify-content:space-between;align-items:center;padding:18px;display:flex}h1{margin:0;font-size:clamp(19px,5.5vw,25px)}button{cursor:pointer;font:inherit;border:0;border-radius:12px;padding:10px}#version{margin-inline:.55em auto;font-size:12px}#controls{justify-content:space-between;align-items:center;gap:8px;margin:0 12px 8px;display:flex}#controls label{align-items:center;gap:6px;font-size:14px;display:flex}#controls button,#controls select{min-height:44px;color:inherit;font:inherit;background:#fff9ef;border:1px solid #d5c3ab;border-radius:10px;padding:4px 8px}#controls button[aria-pressed=true]{background:#d4e6cd;border-color:#749c64}#scene{background:#e9ddc7;border-radius:20px;height:min(52dvh,490px);margin:0 10px;position:relative;overflow:hidden}canvas{width:100%;height:100%;display:block}#msg{text-align:center;min-height:40px;padding:10px;font-size:13px}#lanes{grid-template-columns:repeat(4,1fr);gap:12px;padding:15px 20px;display:grid}.lane{align-content:start;gap:10px;display:grid}.tile{color:#fff;min-height:44px;padding:4px;font-size:24px;font-weight:900;box-shadow:0 4px #0003}.tile.front:active{transform:translateY(2px);box-shadow:0 2px #0003}.tile.front.blocked{filter:saturate(.55);box-shadow:inset 0 0 0 2px #674522,0 4px #0003}.warning{color:#a43d30;font-weight:750}.tile:disabled{opacity:.38}#meter{justify-content:space-between;margin:10px 20px;font-size:12px;display:flex}progress{accent-color:#83a66c;width:calc(100% - 40px);margin:0 20px}@media (height<=900px){header{padding:6px 12px}#scene{height:min(52dvh,100dvh - 345px);min-height:205px}#meter{margin-block:4px}#msg{min-height:30px;padding:5px}#lanes{gap:8px;padding-block:4px 8px}.lane{gap:6px}}</style>
+    <script type="module" crossorigin src="/pixel-pull-play/assets/index-DDU2zIFQ.js"></script>
   </head>
   <body>
     <main>
       <header>
         <h1>你可拉倒吧！</h1>
-        <button id="reset">↻ 重玩</button>
+        <span id="version">V0.5</span>
+        <button id="reset">重玩</button>
       </header>
+      <div id="controls">
+        <label
+          >关卡
+          <select id="level"></select
+        ></label>
+        <button id="sound" type="button" aria-pressed="false">音效</button>
+        <button id="vibration" type="button" aria-pressed="false">震动</button>
+      </div>
       <div id="scene"></div>
       <div id="meter">
         <span id="progress"></span><span id="capacity"></span>
