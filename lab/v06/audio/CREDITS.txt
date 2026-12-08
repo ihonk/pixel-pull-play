@@ -1,0 +1,16 @@
+Pixel Pull · V0.6 Wood ASMR · Audio credits
+
+Kenney — Impact Sounds
+Original catalog: https://kenney.nl/assets/impact-sounds
+Distributed from: https://github.com/Boyquotes/kenney-impact-sounds-for-godot/tree/999dd1684873f8b020a3aa5b26e713da21688924
+License: CC0 1.0 Universal. Commercial use and redistribution permitted.
+Attribution is optional. CC0 text included beside these files.
+
+Each family below contains variants 000–004. OGG files are unmodified:
+impact_wood_light and impact_wood_medium — taps and secondary collisions
+impact_wood_heavy — heavy landings
+impact_plank_medium — cracking
+footstep_wood — footsteps and arrivals
+
+Playback varies pitch, gain and stereo placement. Rope grab, strain and
+sliding use original procedural audio as a temporary substitute for recordings.
